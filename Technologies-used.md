@@ -1,4 +1,6 @@
-Main technologies, frameworks and libraries used:
+## Technologies, tools, frameworks and libraries used
+
+[Git](https://git-scm.com/): Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
 [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html): Java allows you to play online games, chat with people around the world, calculate your mortgage interest, and view images in 3D, just to name a few. It's also integral to the intranet applications and other e-business solutions that are the foundation of corporate computing.
 
