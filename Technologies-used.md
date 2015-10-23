@@ -2,6 +2,8 @@
 
 [Git](https://git-scm.com/): Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
+[Gradle](http://gradle.org/): From command line to IDE to continuous integration, only one Enterprise build automation system to rule them all. Declare and execute all tasks necessary to compile, test, package and ship multi-language multi-platform multi-project and multi-channel software, SaaS and Mobile Apps.
+
 [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html): Java allows you to play online games, chat with people around the world, calculate your mortgage interest, and view images in 3D, just to name a few. It's also integral to the intranet applications and other e-business solutions that are the foundation of corporate computing.
 
 [Apache Commons](https://commons.apache.org/): Apache Commons is an Apache project focused on all aspects of reusable Java components.
