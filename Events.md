@@ -21,7 +21,8 @@ One numerical value in fixed time intervals.
 
 Signals some event as it happens. Optionally can signal "reset" event to reset counting from 0.
 
-* traffic counter
+* car/bicycle/pedestrian passed by (traffic counter)
+* page printed
 
 ### Toggle
 
