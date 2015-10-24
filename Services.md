@@ -4,7 +4,7 @@ Most of the functionalities in Hive are implemented as isolated services that ma
 
 Jetty is a servlet container that provides HTTP services. By default it listens on all available interfaces on port 1800, but that, together with many other options, can be configured in `jetty.xml` file.
 
-Provided HTTP services re:
+Provided HTTP services are:
 
 ### Web interface
 
