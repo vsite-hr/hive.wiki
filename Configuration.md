@@ -18,3 +18,5 @@ JDBC config. Not needed if not using SQL storage.
 ## jetty.xml
 
 Jetty config. Not needed if not using Jetty (although, that is highly unlikely :) ).
+
+If HTTPS or virtualhost routing is desired, use [HAProxy](http://www.haproxy.org/).
