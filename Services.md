@@ -14,6 +14,10 @@ Provided HTTP services re:
 
 All services are under `/api` path. E.g. `/status` service is by default available at URL <http://localhost:1800/api/status>
 
+Many REST services return XML or JSON objects. Type of response (XML or JSON) is determined according to  `Accept` header in HTTP request. To receive XML set `Accept: application/xml` or to receive JSON set `Accept: application/json`.
+
+For testing REST services any browser can be used, although Chrome extension [Postman]<https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop> is of great help.
+
 ##### /status
 
 Gives status report of running Hive.
