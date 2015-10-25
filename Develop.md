@@ -1,6 +1,6 @@
 clone repo
 
-`git pull` from cloned repo
+`git clone <cloned repo URL>`
 
 Rename `gradle.template.properties` to `gradle.properties` and adjust content.
 
