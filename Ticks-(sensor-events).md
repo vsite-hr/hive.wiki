@@ -1,4 +1,4 @@
-Every sensor produces events of some supported type:
+Sensors produces ticks - measurable data that is generated upon certain events or at specific time intervals. Hive supports following type of ticks:
 
 ### Value
 
@@ -19,7 +19,7 @@ One numerical value in fixed time intervals.
 
 ##### Visualisations
 
-* linear graph (more events on same graph?)
+* linear graph (more ticks on same graph?)
 * gauge
 
 ##### Alarms
@@ -122,6 +122,6 @@ Produces image in fixed time perions or when external event happens (motion dete
 
 * motion detection
 
-Introducing new event types should be backward compatible with existing ones.
+Introducing new tick types should be backward compatible with existing ones.
 
 Alarms may be send via email, SMS, by calling web service.
