@@ -68,6 +68,83 @@ Response:
     }
 ]```
 
+##### GET /sensor/{id}
+
+Gets data for sensor with given ID. 
+
+Example: HTTP GET <http://localhost:1800/api/1/sensor/3f07ffec-7cd2-11e5-8be1-64315096cc59>
+
+Response:
+```json
+{
+    "id": "3f07ffec-7cd2-11e5-8be1-64315096cc59",
+    "deviceId": "first",
+    "name": "Test sensor #1"
+}
+```
+
+##### GET /tick (params are too many to count, check source code and fix this Wiki :) )
+
+Gets cumulative thicks, disregarding their type.
+
+Example: <http://localhost:1800/api/1/tick?sensor=918ba870-7d06-11e5-8be1-64315096cc59&receivedAfter=2015-10-28T00%3A30%3A00.000%2B0000>
+
+Response:
+```json
+[
+    {
+        "id": "749b8a82-7d0b-11e5-8be1-64315096cc59",
+        "receivedTime": "2015-10-28T00:33:05.911+0000",
+        "sensor": {
+            "id": "918ba870-7d06-11e5-8be1-64315096cc59",
+            "deviceId": "asdf"
+        },
+        "type": "Value"
+    },
+    {
+        "id": "4ba31caa-7d0e-11e5-8be1-64315096cc59",
+        "receivedTime": "2015-10-28T00:53:25.665+0000",
+        "sensor": {
+            "id": "918ba870-7d06-11e5-8be1-64315096cc59",
+            "deviceId": "asdf"
+        },
+        "type": "Value"
+    }
+]
+```
+
+##### GET /tick/value (params are too many to count, check source code and fix this Wiki :) )
+
+Gets value thicks.
+
+Example: <http://localhost:1800/api/1/tick/value?sensor=918ba870-7d06-11e5-8be1-64315096cc59&valueFrom=14>
+
+Response:
+```json
+[
+    {
+        "id": "af459d24-7d08-11e5-8be1-64315096cc59",
+        "receivedTime": "2015-10-28T00:13:15.844+0000",
+        "sensor": {
+            "id": "918ba870-7d06-11e5-8be1-64315096cc59",
+            "deviceId": "asdf"
+        },
+        "type": "Value",
+        "value": 14
+    },
+    {
+        "id": "b20422e0-7d0a-11e5-8be1-64315096cc59",
+        "receivedTime": "2015-10-28T00:27:39.441+0000",
+        "sensor": {
+            "id": "918ba870-7d06-11e5-8be1-64315096cc59",
+            "deviceId": "asdf"
+        },
+        "type": "Value",
+        "value": 14
+    }
+]
+```
+
 ##### PUT /tick/value (params are _device_id_ and _value_)
 
 Creates new tick of type `Value`. Registers new device if necessary.
