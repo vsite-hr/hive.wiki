@@ -68,7 +68,7 @@ Response:
     }
 ]```
 
-##### GET /sensor/{id}
+##### GET /sensor/(id)
 
 Gets data for sensor with given ID. 
 
