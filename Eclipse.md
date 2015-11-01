@@ -20,3 +20,7 @@ Debug configuration:
 * choose main class `hr.vsite.hive.HiveCmd`
 * add `conf` folder to classpath (or define `HIVE_CONF` env)
 * Working directory: `${workspace_loc:hive/src/main/dist}`
+
+To access JavaFx in Java8 with Eclipse:
+
+Go to Build Path/ JRE/ Access rules/ Edit/ Add/ Accessible: javafx/**
