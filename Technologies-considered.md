@@ -36,3 +36,5 @@ for rapid development of maintainable high performance protocol servers & client
 [MessagePack-RPC](https://github.com/msgpack-rpc/msgpack-rpc): inter-process messaging library that uses MessagePack for object serialization.
 
 [Grizzly](https://grizzly.java.net/): Grizzly’s goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more!
+
+[Spark](http://sparkjava.com/): A tiny Sinatra inspired framework for creating web applications in Java 8 with minimal effort
