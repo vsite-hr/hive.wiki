@@ -38,3 +38,5 @@ for rapid development of maintainable high performance protocol servers & client
 [Grizzly](https://grizzly.java.net/): Grizzly’s goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more!
 
 [Spark](http://sparkjava.com/): A tiny Sinatra inspired framework for creating web applications in Java 8 with minimal effort
+
+[MQTT](http://mqtt.org/): MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. It was designed as an extremely lightweight publish/subscribe messaging transport. It is useful for connections with remote locations where a small code footprint is required and/or network bandwidth is at a premium. For example, it has been used in sensors communicating to a broker via satellite link, over occasional dial-up connections with healthcare providers, and in a range of home automation and small device scenarios. It is also ideal for mobile applications because of its small size, low power usage, minimised data packets, and efficient distribution of information to one or many receivers
