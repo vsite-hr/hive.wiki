@@ -6,6 +6,8 @@
 
 1. `git clone git@github.com:vsite-hr/hive.git`
 
+1. `cd hive`
+
 1. `gradle installDist`
 
 1. `cd build/install/hive/`
